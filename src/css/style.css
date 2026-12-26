@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f0f0f0;
+  font-family: sans-serif;
+}
+
+.validator {
+  background: #fff;
+  padding: 32px;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+h1 {
+  font-size: 20px;
+  margin-bottom: 24px;
+}
+
+.input-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+#card-input {
+  width: 320px;
+  padding: 12px 60px 12px 16px;
+  font-size: 18px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+#card-input:focus {
+  border-color: #4a90d9;
+}
+
+.card-logo {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 32px;
+  width: auto;
+}
+
+.hidden {
+  display: none;
+}
+
+.result {
+  margin-top: 16px;
+  font-size: 16px;
+  min-height: 24px;
+}
+
+.result.valid {
+  color: #2e7d32;
+}
+
+.result.invalid {
+  color: #c62828;
+}
